@@ -1,50 +1,50 @@
 {
   "package": "com.hd.zhibo",
-  "version_name": "3.6.3",
-  "version_code": 393,
-  "apk_md5": "34cababd6280dc02b714402668fb1347",
+  "version_name": "3.6.5",
+  "version_code": 395,
+  "apk_md5": "7c400bd6fbde7e2faa9124a8c6c7bbeb",
   "apk_size": 9603350,
   "chunk_size": 102400,
   "chunk_count": 94,
   "note": "更新了N个BUG，优化播放体验，播放更流畅！",
-  "updated_at": "2026-12-11T23:11:35+08:00",
-  "base_url": "https://raw.githubusercontent.com/mycjzb/com.hd.zhibo/master/chunks/393/",
-  "base_url_backup": "https://cdn.jsdelivr.net/gh/mycjzb/com.hd.zhibo@master/chunks/393/",
+  "updated_at": "2026-12-11T23:23:43+08:00",
+  "base_url": "https://raw.githubusercontent.com/mycjzb/com.hd.zhibo/master/chunks/395/",
+  "base_url_backup": "https://cdn.jsdelivr.net/gh/mycjzb/com.hd.zhibo@master/chunks/395/",
   "chunks": [
     {
       "i": 0,
       "name": "part-0000.png",
-      "md5": "65a03ca4684ea38bd2a92c5a8362d38f",
+      "md5": "08d857e42a43446c838bf2fb76c67229",
       "size": 102400
     },
     {
       "i": 1,
       "name": "part-0001.png",
-      "md5": "47301bfdfe301bd6b06efdc64b0ef963",
+      "md5": "1736330e220dbdd5baee87f4befd71a0",
       "size": 102400
     },
     {
       "i": 2,
       "name": "part-0002.png",
-      "md5": "d522752c40cbe6300020866bfeca459b",
+      "md5": "dea0730e3513d052caf1729bff17c64e",
       "size": 102400
     },
     {
       "i": 3,
       "name": "part-0003.png",
-      "md5": "909948eb506434f86c698892b00cc412",
+      "md5": "f1712443b7dc673e966251c2a72afdb5",
       "size": 102400
     },
     {
       "i": 4,
       "name": "part-0004.png",
-      "md5": "e137ad61a8ecdd5527a11aef2999e9d0",
+      "md5": "631d40a51403a44c7c5322363945b755",
       "size": 102400
     },
     {
       "i": 5,
       "name": "part-0005.png",
-      "md5": "92a88cc447fa9aff75fbdfd39afe5203",
+      "md5": "ae54f1b51a38a8d85df093c93acb97ae",
       "size": 102400
     },
     {
@@ -62,19 +62,19 @@
     {
       "i": 8,
       "name": "part-0008.png",
-      "md5": "1a6992f392bb550b17afc5104568a42b",
+      "md5": "f546ac3aacc606acd8a01e03ed08ac12",
       "size": 102400
     },
     {
       "i": 9,
       "name": "part-0009.png",
-      "md5": "27dc525c8837945c37266c110172df1e",
+      "md5": "242eb63a98d847e03452c194efb98eae",
       "size": 102400
     },
     {
       "i": 10,
       "name": "part-0010.png",
-      "md5": "5fa9943a298830dcaeb46588db42a5c2",
+      "md5": "e159b0641b98403e80dade7f0c8c0339",
       "size": 102400
     },
     {
@@ -512,7 +512,7 @@
     {
       "i": 83,
       "name": "part-0083.png",
-      "md5": "5abf08cd01106236919d1cacdcc6e254",
+      "md5": "d263fffce39af462960b96edecf30fb1",
       "size": 102400
     },
     {
@@ -566,13 +566,13 @@
     {
       "i": 92,
       "name": "part-0092.png",
-      "md5": "b488be8cebfbffe81173262767bebe8a",
+      "md5": "32ee009631cebf426dd7a443ebc6be23",
       "size": 102400
     },
     {
       "i": 93,
       "name": "part-0093.png",
-      "md5": "53715f4bbf62019a882c00fa21ad1b2f",
+      "md5": "cba9dd6321bf4953de42b11737bd726f",
       "size": 80150
     }
   ]
